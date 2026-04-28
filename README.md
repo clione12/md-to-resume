@@ -2,6 +2,12 @@
 
 一个面向中文技术简历的 Markdown 简历生成器。你只需要维护一份 Markdown 文件，就可以生成带排版样式的 HTML，并可选导出 PDF。
 
+## 效果预览
+
+<p align="center">
+  <img src="docs/resume-preview.png" alt="PDF 简历预览" width="420">
+</p>
+
 ## 关键特性
 
 - 使用 Markdown 编写简历，适合版本管理和反复迭代。
@@ -151,6 +157,7 @@ sudo apt-get install -y chromium-browser
 .
 ├── resume_creator.py              # 通用渲染脚本
 ├── examples/resume-template.md    # 匿名示例简历
+├── docs/resume-preview.png        # README 中展示的 PDF 预览图
 ├── requirements.txt               # Python 依赖
 ├── assets/                        # 可放证件照等静态资源
 └── generated/                     # 生成结果，默认不纳入版本管理
